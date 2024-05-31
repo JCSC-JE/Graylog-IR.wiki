@@ -42,6 +42,4 @@ Make sure you restarted both services for the changes to take effect.
 ## POST Installation ##
 1. Login to your new graylog instance on the configured ip on port 9000 e.g http://192.168.1.20:9000 and navigate to System > Configurations > Message Processors. Now set the order to that shown below.
 
-<img src="images/message-processing-order.png" alt="Message Processing Order">
-
-![img](/.images/message-processing-order.png?raw=true)
+![](https://github.com/JCSC-JE/Graylog-IR/blob/main/images/message-processing-order.png)
