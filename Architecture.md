@@ -1,5 +1,3 @@
-![](https://github.com/JCSC-JE/Graylog-IR/blob/main/images/jcsc-logo.png)
-
 ## Graylog-IR Architecture
 
 The diagram below shows the architecture of the Graylog server configuration
