@@ -11,7 +11,17 @@ The aim of this project is to help small national CSIRTS automate incident respo
 * IIS 8.5 support
  
 ## Prerequisites
-- OS: GNU Linux / Ubuntu knowledge
+
+**You must have enabled Windows to log events correctly on your windows systems, otherwise you will get very little logs of use after ingestion.**
+
+Have a look at the following Github repositories
+
+**Yamato Security**<br>
+[Enable Windows Logging for DFIR](https://github.com/Yamato-Security/EnableWindowsLogSettings)
+
+**Australian Signals Directorate**<br>
+[Windows Event logging Github repository](https://github.com/AustralianCyberSecurityCentre/windows_event_logging)<br>
+[Windows Logging Technical Guidance](https://www.cyber.gov.au/resources-business-and-government/maintaining-devices-and-systems/system-hardening-and-administration/system-monitoring/windows-event-logging-and-forwarding)
 
 ## Getting Started
 Download this repository to your local machine:
