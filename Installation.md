@@ -1,6 +1,3 @@
-![](https://github.com/JCSC-JE/Graylog-IR/blob/main/images/jcsc-logo.png)
-
-## Graylog Installation ##
 1. Install Ubuntu 22.04 Server LTS
 2. Enable SSH access and login
 3. Get the Graylog Installation. This will install the latest branch 0f 5.2 branch
