@@ -1,0 +1,1 @@
+There are a number of methods to ingest data to our Graylog analysis system.
