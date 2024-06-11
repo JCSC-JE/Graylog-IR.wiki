@@ -41,3 +41,4 @@ JSON files sent into the system use an Graylog extractor to extract the fields. 
 
 Below is an example of EVTX logs having been ingested.
 
+![](https://github.com/JCSC-JE/Graylog-IR/blob/main/images/[ingested-data.PNG](https://github.com/JCSC-JE/Graylog-IR/blob/main/images/ingested-data.PNG))
