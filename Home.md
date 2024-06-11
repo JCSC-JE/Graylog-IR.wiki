@@ -38,10 +38,6 @@ For details on architecture please see the wiki page here.
 ## Credit
 This work would not be possible without the work of others. While their work is credited where seen, below is a list of contributors and their respective projects:
 
-### Roberto Rodriguez - (@Cyb3rWard0g)
-#### HELK Project - Logstash and Winlogbeat Configuration/Pipeline Files
-https://github.com/Cyb3rWard0g/HELK
-
 ### SwiftOnSecurity
 #### Sysmon-Config - Crowd-sourced Sysmon configuration file template for high-quality event tracing 
 https://github.com/SwiftOnSecurity/sysmon-config
