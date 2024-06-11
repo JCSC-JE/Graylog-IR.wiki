@@ -17,7 +17,7 @@ Please reach out to the JCSC via the hello@jcsc.je mailbox.
 Please reach out to the JCSC via the hello@jcsc.je mailbox.
 
 ## Why are there so few dashboards at the moment? ##
-These will be added shortly, it was decided to release. These will be added in July 2024 with instructions to install the updated dashboards.
+These will be added shortly, but the dashboard creation was delayed, it was decided to release at FIRST Fukuoka 2024. These will be added in July 2024 with instructions to install the updated dashboards.
 
 ## Are there detections rules? ##
-These will be added in due time, with templates for emailing alerts.
+Not at present, these will be added soon with templates for emailing alerts. It was intended to have them ready but incidents happen.
