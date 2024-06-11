@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/JCSC-JE/Graylog-IR/blob/main/images/jcsc-logo.png">
+</p>
+
 This page will try to answer some questions regarding the system and it s operation.
 
 ## Why are there no filtering / dashboards for CSV / JSON Files ? ##
