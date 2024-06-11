@@ -37,7 +37,7 @@ You can use Filebeat to send JSON files into the analysis system, simply modify 
 
 JSON files sent into the system use an Graylog extractor to extract the fields. If uses the standard of a colon for separating key value pair and a comma between fields.  
 
-##Screenshot ##
+## Screenshot ##
 
 Below is an example of EVTX logs having been ingested.
 
