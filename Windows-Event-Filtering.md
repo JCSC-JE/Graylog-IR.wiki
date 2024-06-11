@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/JCSC-JE/Graylog-IR/blob/main/images/jcsc-logo.png">
+</p>
+
 The tables blow show which Windows Event ID's are filtered by the drop rules in the pipelines.
 
 ## Log Source : Security
