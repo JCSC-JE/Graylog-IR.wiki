@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/JCSC-JE/Graylog-IR/blob/main/images/jcsc-logo.png">
+</p>
+
 There are a number of methods to ingest data to our Graylog analysis system. The system uses the follow ports and protocols to ingest data via Graylog inputs.
 
 | Port | Protocol | Log Type | Graylog Input Type |
