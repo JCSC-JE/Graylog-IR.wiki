@@ -32,10 +32,10 @@ Download this repository to your local machine:
 git clone https://github.com/JCSC-JE/Graylog-IR.git
 ```
 ## Installation
-For details on installation please see the wiki page here. It should be noted that a VM can be provided if you contact the JCSC.
+For details on installation please see the wiki [Installation](https://github.com/JCSC-JE/Graylog-IR/wiki/Installation) page. It should be noted that a VM can be provided if you contact the JCSC.
 
 ## Architecture
-For details on architecture please see the wiki page here.
+For details on architecture please see the [Architecture](https://github.com/JCSC-JE/Graylog-IR/wiki/Architecture) page.
  
 ## Credit
 This work would not be possible without the work of others. While their work is credited where seen, below is a list of contributors and their respective projects:
