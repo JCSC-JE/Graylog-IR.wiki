@@ -30,7 +30,7 @@ Once execute the script will ask for some information such as Client, Case Numbe
 2. **The path to the logs must not contain any spaces or ingestion will fail.**
 
 ## CSV Files
-For csv ingestion, you can use either Filebeat or you can use any programming language to read the csv files and then send to the analysis system. If you use the python code example in the ingestion > csv directory then you will have to change the input type to GELF UDP
+For csv ingestion, you can use either Filebeat or you can use any programming language to read the csv files and then send to the analysis system. If you use the python code example in the ingestion > csv directory then you will have to change the input type to GELF UDP.
 
 ## JSON Files
 You can use Filebeat to send JSON files into the analysis system, simply modify the file path and destination IP address in the filebeat.yml file in the Filebeat directory in this repository.
