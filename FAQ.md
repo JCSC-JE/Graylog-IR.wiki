@@ -1,1 +1,13 @@
 This page will try to answer some questions regarding the system and it s operation.
+
+## Why are there no filtering / dashboards for CSV / JSON Files ? ##
+As CSV / JSON data could be anything from a firewall logs to a custom application, it is not possible to build them. It is suggested that you ingest the data and then build the dashboards to showcase the data that you want to.
+
+## I am having trouble building the system ##
+There is support via the Graylog forums [Graylog Community Forums](https://community.graylog.org/).
+
+## We are a CSIRT / national CSIRT and need help ##
+Please reach out to the JCSC via the hello@jcsc.je mailbox.
+
+## We are a CSIRT / national CSIRT, can we have a copy of the virtual machine ##
+Please reach out to the JCSC via the hello@jcsc.je mailbox.
