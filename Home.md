@@ -27,7 +27,6 @@ Have a look at the following Github repositories
 
 ## Getting Started
 Download this repository to your local machine:
-
 ```shell
 git clone https://github.com/JCSC-JE/Graylog-IR.git
 ```
@@ -36,7 +35,17 @@ For details on installation please see the wiki [Installation](https://github.co
 
 ## Architecture
 For details on architecture please see the [Architecture](https://github.com/JCSC-JE/Graylog-IR/wiki/Architecture) page.
- 
+
+## Dashboards ##
+Below is an example of dashboards available, more will be added in July 2024.
+
+<p align="center">
+  <img src="https://github.com/JCSC-JE/Graylog-IR/blob/main/images/rdp-events.PNG">
+</p>
+<p align="center">
+  <img src="https://github.com/JCSC-JE/Graylog-IR/blob/main/images/scheduled-tasks.PNG">
+</p>
+
 ## Credit
 This work would not be possible without the work of others. While their work is credited where seen, below is a list of contributors and their respective projects:
 
