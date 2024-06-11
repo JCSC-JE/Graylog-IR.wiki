@@ -15,3 +15,6 @@ Please reach out to the JCSC via the hello@jcsc.je mailbox.
 
 ## We are a CSIRT / national CSIRT, can we have a copy of the virtual machine ##
 Please reach out to the JCSC via the hello@jcsc.je mailbox.
+
+## Why are there so few dashboards at the moment? ##
+These will be added shortly, it was decided to release and add them later.
