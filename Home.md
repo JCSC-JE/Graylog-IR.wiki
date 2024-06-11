@@ -40,6 +40,9 @@ For details on architecture please see the [Architecture](https://github.com/JCS
 Below is an example of dashboards available, more will be added in July 2024.
 
 <p align="center">
+  <img src="https://github.com/JCSC-JE/Graylog-IR/blob/main/images/windows-summary.PNG">
+</p>
+<p align="center">
   <img src="https://github.com/JCSC-JE/Graylog-IR/blob/main/images/rdp-events.PNG">
 </p>
 <p align="center">
