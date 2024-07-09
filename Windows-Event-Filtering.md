@@ -65,11 +65,8 @@ The tables blow show which Windows Event ID's are filtered by the drop rules in 
 | 7026 | Service Start failure or crash|
 | 7031 | Service Start failure or crash|
 | 7032 | Service Start failure or crash|
-| 7034 | Service Start failure or crash|
-| 7024 | Service terminated|
-| 7032 | Service stop|
 | 7033 | The Service Control Manager did not initialize successfully.|
-| 7034 | Service terminated unexpectantly|
+| 7034 | Service Start failure or crash|
 | 7045 | New windows service|
 
 ## Log Source : Microsoft-Windows-TerminalServices-LocalSessionManager/Operational
@@ -143,6 +140,3 @@ The tables blow show which Windows Event ID's are filtered by the drop rules in 
 | --- | --- |
 | 5857 | Operation_StartedOperational |
 | 5858 | Operation_ClientFailure |
-| 5850 | Operation_EssStarted |
-| 5860 | Operation_TemporaryEssStarted |
-| 5861 | Operation_ESStoConsumerBinding|
